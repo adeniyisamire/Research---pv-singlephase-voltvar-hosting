@@ -1,10 +1,13 @@
 cff-version: 1.2.0
-message: "If you use this software or data, please cite it. The DOI will be added after the Zenodo deposit."
+message: "If you use this software or data, please cite it using the metadata below."
 title: "Code and results for: Single-Phase Photovoltaic Connections and Volt-VAR Control: A Hosting-Capacity Assessment Across Six Low-Voltage Benchmark Grids"
 type: software
+version: v1.1.2
+date-released: 2026-12-20
 authors:
   - family-names: Adeniyi
     given-names: "Samuel I."
     orcid: "https://orcid.org/0009-0005-3090-1787"
 license: MIT
-repository-code: "https://github.com/YOUR-USERNAME/YOUR-REPO"
+repository-code: "https://github.com/adeniyisamire/Research---pv-singlephase-voltvar-hosting"
+abstract: "Python and C code, result files and documentation for a simulation study of Volt-VAR control and single-phase PV connection on six SimBench low-voltage grids. Research code accompanying an unpublished manuscript; results are simulations without field validation."

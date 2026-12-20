@@ -1,5 +1,3 @@
-# Research---pv-singlephase-voltvar-hosting
-[README.md](https://github.com/user-attachments/files/36604756/README.md)
 # Single-phase PV connections and Volt-VAR control: hosting capacity on six SimBench LV grids
 
 Code, results and documentation for the manuscript *Single-Phase Photovoltaic Connections and Volt-VAR Control: A Hosting-Capacity Assessment Across Six Low-Voltage Benchmark Grids* (draft, not yet published). Author: Samuel I. Adeniyi (ORCID 0009-0005-3090-1787).
@@ -35,16 +33,16 @@ Needs a C compiler (gcc). Random draws use fixed seeds (0-9; 0-4 for the zero-se
 ## Definitions
 alpha = total PV array rating / transformer rating. Hosting capacity = largest alpha with every daylight 15-minute step at or below 1.05 pu and thermal loading at or below 100% ("strict" rule). ILR = array DC rating / inverter AC rating (base case 1.2). Cables: zero-sequence impedance Z0 = 4 Z1 is a derived assumption, not measured data.
 
-## Verification status (honest summary)
-- On 2026-12-20, in a fresh Python 3.12 virtual environment, I ran `pip install -r requirements.txt`, `bash scripts/smoke_test.sh`, and `bash scripts/run_all.sh 2>&1 | tee rerun_log.txt`. The smoke test ended with `SMOKE TEST PASSED`. The full rerun exited with status 0; the complete output is in `rerun_log.txt`.
-- Compilation and pandapower validation reproduced from the archived code (max difference 1.7e-5 pu).
-- OpenDSS Volt-VAR comparison: voltage differences about 1e-6 pu. A 2% active-power difference in the original check came from the check's expectation ignoring reactive priority; with the corrected expectation (rural1, semiurb4 only) it is below 2e-5 of rating.
-- Rerun CSV comparison against `results/`: 10 of 13 regenerated files matched exactly: `validation.csv`, `hc_all.csv`, `x1_rating.csv`, `x2_snapshot.csv`, `x6_exact.csv`, `x3b_opendss_rural1_semiurb4.csv`, `diag_vuf.csv`, `s4_real.csv`, `s4_zs.csv`, and `s4_ilr.csv`. The remaining differences are: `fixed.csv` has 24 extra rows and `hc.csv` has 48 extra rows for `semiurb5` and `urban6`, while all rows shared with the archived files match; `x3_opendss_all.csv` has the same 18 rows and values when matched by grid/step/alpha (the archived row order is different), with differences below floating-point tolerance.
-- Zero-sequence data, the Volt-VAR curve (taken from a secondary source, not from the standard's table) and the ILR base case are unverified assumptions. No IEEE 1547-2018 compliance is claimed.
+## Verification status
+- **Clean-start rerun (20 Dec 2026):** the pipeline in `scripts/run_all.sh` was rerun from a fresh copy of this repository (kernels recompiled, pinned libraries, same seeds, 2 CPU cores, about 40 minutes) by the AI assistant in its sandbox (timings in the author's own log differ, as expected on other hardware). Every rerun result file matched the archived one exactly (maximum absolute difference 0): balanced hosting capacity, rating variants, ILR cases, zero-sequence envelope, realism checks, screening-versus-exact check (48/48), OpenDSS comparison, unbalance diagnostic and snapshot. Details and logs: `results/rerun_2026-12-20/`. This shows repeatability on one platform; it is not an independent test of the method. The author then repeated the run on his own computer; his log is in `results/author_rerun_2026-12-20/rerun_log.txt`. It shows the same pipeline running to completion, with the printed validation table, OpenDSS rows and unbalance diagnostic equal to the assistant's run (the log holds printed output only; the author's result CSV files were not committed or compared file by file).
+- **Not rerun:** `exp3.py`/`anal3.py` (earlier experiments with nameplate-rated inverters, files `results/main/u_*.csv`, superseded) and the phase-selection experiment (`results/not_in_manuscript/`, not in the paper).
+- pandapower validation: max difference 1.7e-5 pu.
+- OpenDSS Volt-VAR comparison (18 steps, six grids): voltage differences about 1e-6 pu. The original check showed active-power differences up to 2% of rating in two steps; this came from the check ignoring reactive priority. With the corrected expectation (`x3b.py`) all 18 steps agree within 1.0e-5 of rating.
+- Unbalance diagnostic (`diag_vuf.py`, 36 cases): voltage unbalance factor at hosting capacity 0.3-1.2%; the 1.05 pu limit binds first in 34 of 36 cases.
+- Unverified assumptions: zero-sequence impedance (Z0 = 4 Z1, derived; envelope varied), the Volt-VAR curve (checked against a secondary source quoting IEEE 1547-2018 Table 8, not the standard) and the ILR 1.2 base case. No IEEE 1547-2018 compliance is claimed.
 
 ## AI use and authorship
 The initial topic, plan, literature search, code, first simulations, figures, tables and drafts were produced by the AI system Claude (Anthropic); the author modified the code, ran simulations and reruns, analysed results and drafted parts of the manuscript. See `docs/AI_USE_DISCLOSURE.md`. Claude is not an author.
 
 ## Licences
 Code: MIT (see `LICENSE`). Result files and figures: intended CC BY 4.0 (author to confirm). SimBench data: ODbL.
-
