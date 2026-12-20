@@ -1,0 +1,90 @@
+    grid  nodes  loads  trafo_kVA  mean_abs_err_pu  max_abs_err_pu
+  rural1     14     13      160.0         0.000016        0.000017
+  rural2     96     99      250.0         0.000008        0.000011
+  rural3    128    118      400.0         0.000003        0.000006
+semiurb4     43     41      400.0         0.000014        0.000015
+semiurb5    110    104      630.0         0.000006        0.000009
+  urban6     58    111      630.0         0.000011        0.000012
+            pload     qload  Wind_p  PV_p  RES_p  Slack_vm
+Study Case                                                
+hL            1.0  1.000000    0.00  0.00    0.0     0.965
+n1            1.0  1.000000    0.00  0.00    0.0     0.965
+hW            1.0  1.000000    1.00  0.80    1.0     0.965
+hPV           1.0  1.000000    0.85  0.95    1.0     0.965
+lW            0.1  0.122543    1.00  0.80    1.0     1.055
+lPV           0.1  0.122543    0.85  0.95    1.0     1.055
+rural1 16.70096778869629
+rural2 204.17215824127197
+rural3 463.45037293434143
+semiurb4 560.6097552776337
+semiurb5 773.4072360992432
+urban6 884.0896947383881
+x1 done
+done
+done
+done
+{'grid': 'rural1', 'step': 13196, 'alpha': 1.076, 'max_dV': 1.6290742717028905e-06, 'max_Vsolver': 1.0474069548268934, 'max_Vdss': 1.0474053257526217, 'max_dQ_over_rating': np.float64(4.994661417794467e-05), 'max_dP_over_rating': np.float64(0.019583354138466066), 'P_ratio_med': 0.9998187888252543, 'converged': True}
+{'grid': 'rural1', 'step': 14062, 'alpha': 1.076, 'max_dV': 9.172138164537103e-07, 'max_Vsolver': 1.044963186505713, 'max_Vdss': 1.0449622692918965, 'max_dQ_over_rating': np.float64(2.7660593060339217e-05), 'max_dP_over_rating': np.float64(7.791044266250848e-10), 'P_ratio_med': 0.9999999997071995, 'converged': True}
+{'grid': 'rural1', 'step': 21645, 'alpha': 1.076, 'max_dV': 9.083918142138714e-07, 'max_Vsolver': 1.0444327221409753, 'max_Vdss': 1.044431813749161, 'max_dQ_over_rating': np.float64(2.7567800985581717e-05), 'max_dP_over_rating': np.float64(7.319583677719843e-10), 'P_ratio_med': 0.9999999997042017, 'converged': True}
+{'grid': 'rural2', 'step': 14352, 'alpha': 0.664, 'max_dV': 4.146456147324784e-07, 'max_Vsolver': 1.0475215989669986, 'max_Vdss': 1.0475211843213839, 'max_dQ_over_rating': np.float64(2.0939394508244154e-05), 'max_dP_over_rating': np.float64(1.366251667741189e-10), 'P_ratio_med': 1.000000000000142, 'converged': True}
+{'grid': 'rural2', 'step': 14154, 'alpha': 0.664, 'max_dV': 3.9508165050605726e-07, 'max_Vsolver': 1.0438950272076923, 'max_Vdss': 1.0438946321260418, 'max_dQ_over_rating': np.float64(2.747303548325801e-05), 'max_dP_over_rating': np.float64(1.0183609382397006e-10), 'P_ratio_med': 1.0000000000003155, 'converged': True}
+{'grid': 'rural2', 'step': 10890, 'alpha': 0.664, 'max_dV': 4.353688218827756e-07, 'max_Vsolver': 1.0424865515915043, 'max_Vdss': 1.0424861162226824, 'max_dQ_over_rating': np.float64(2.7084519764667738e-05), 'max_dP_over_rating': np.float64(8.761792226169661e-11), 'P_ratio_med': 1.0000000000001998, 'converged': True}
+{'grid': 'rural3', 'step': 19631, 'alpha': 0.754, 'max_dV': 3.678241975446639e-07, 'max_Vsolver': 1.047607990281055, 'max_Vdss': 1.0476076270586105, 'max_dQ_over_rating': np.float64(4.6038992537425304e-05), 'max_dP_over_rating': np.float64(5.79500870010868e-10), 'P_ratio_med': 1.00000000000923, 'converged': True}
+{'grid': 'rural3', 'step': 21836, 'alpha': 0.754, 'max_dV': 4.640528117327847e-07, 'max_Vsolver': 1.0437025428838718, 'max_Vdss': 1.0437020844682015, 'max_dQ_over_rating': np.float64(3.914163380478124e-05), 'max_dP_over_rating': np.float64(2.999584943877109e-10), 'P_ratio_med': 1.0000000000018803, 'converged': True}
+{'grid': 'rural3', 'step': 15499, 'alpha': 0.754, 'max_dV': 4.375162889758144e-07, 'max_Vsolver': 1.042715729561189, 'max_Vdss': 1.0427152974159901, 'max_dQ_over_rating': np.float64(4.4537084611941955e-05), 'max_dP_over_rating': np.float64(1.493603352488162e-10), 'P_ratio_med': 1.000000000006007, 'converged': True}
+{'grid': 'semiurb4', 'step': 14251, 'alpha': 0.912, 'max_dV': 5.932138982256419e-07, 'max_Vsolver': 1.0472490793102787, 'max_Vdss': 1.0472490799552765, 'max_dQ_over_rating': np.float64(4.457557723176037e-05), 'max_dP_over_rating': np.float64(0.009373380644035584), 'P_ratio_med': 1.0000000000008125, 'converged': True}
+{'grid': 'semiurb4', 'step': 9453, 'alpha': 0.912, 'max_dV': 6.004231305478669e-07, 'max_Vsolver': 1.04552159473243, 'max_Vdss': 1.0455210092033096, 'max_dQ_over_rating': np.float64(5.630523833424684e-05), 'max_dP_over_rating': np.float64(1.0521496668660529e-09), 'P_ratio_med': 0.9999999996669195, 'converged': True}
+{'grid': 'semiurb4', 'step': 10213, 'alpha': 0.912, 'max_dV': 5.637664488578054e-07, 'max_Vsolver': 1.0428295756954966, 'max_Vdss': 1.04282902662922, 'max_dQ_over_rating': np.float64(2.1110014487264608e-05), 'max_dP_over_rating': np.float64(5.086690183891045e-11), 'P_ratio_med': 1.0000000000053346, 'converged': True}
+{'grid': 'semiurb5', 'step': 13868, 'alpha': 0.86, 'max_dV': 3.680714895093473e-07, 'max_Vsolver': 1.0471157825840558, 'max_Vdss': 1.0471156102342274, 'max_dQ_over_rating': np.float64(4.985826191312281e-05), 'max_dP_over_rating': np.float64(8.267879793548963e-10), 'P_ratio_med': 0.9999999999247161, 'converged': True}
+{'grid': 'semiurb5', 'step': 20009, 'alpha': 0.86, 'max_dV': 3.5325726477353214e-07, 'max_Vsolver': 1.0439872400718395, 'max_Vdss': 1.0439870810580083, 'max_dQ_over_rating': np.float64(4.429145053298768e-05), 'max_dP_over_rating': np.float64(5.547814735936867e-10), 'P_ratio_med': 0.9999999999439313, 'converged': True}
+{'grid': 'semiurb5', 'step': 14259, 'alpha': 0.86, 'max_dV': 4.221246292512859e-07, 'max_Vsolver': 1.0405598164915337, 'max_Vdss': 1.0405594378956726, 'max_dQ_over_rating': np.float64(4.530786191118325e-05), 'max_dP_over_rating': np.float64(6.256375380319411e-10), 'P_ratio_med': 0.9999999999453851, 'converged': True}
+{'grid': 'urban6', 'step': 14064, 'alpha': 1.118, 'max_dV': 4.009638940871696e-07, 'max_Vsolver': 1.0479805680760845, 'max_Vdss': 1.047980318082489, 'max_dQ_over_rating': np.float64(4.544213329591957e-05), 'max_dP_over_rating': np.float64(1.0628513486792727e-09), 'P_ratio_med': 0.9999999999092699, 'converged': True}
+{'grid': 'urban6', 'step': 14245, 'alpha': 1.118, 'max_dV': 3.338810932174141e-07, 'max_Vsolver': 1.0392578300454318, 'max_Vdss': 1.039257680154005, 'max_dQ_over_rating': np.float64(5.045607398601414e-05), 'max_dP_over_rating': np.float64(6.280454816562656e-10), 'P_ratio_med': 0.9999999999695164, 'converged': True}
+{'grid': 'urban6', 'step': 14151, 'alpha': 1.118, 'max_dV': 3.174123504035009e-07, 'max_Vsolver': 1.03989696792947, 'max_Vdss': 1.0398966505171197, 'max_dQ_over_rating': np.float64(5.2541557765038065e-05), 'max_dP_over_rating': np.float64(6.919245266651271e-10), 'P_ratio_med': 1.0000000000032556, 'converged': True}
+{'grid': 'rural1', 'step': 13196, 'alpha': 1.076, 'max_dV': 1.6290742717028905e-06, 'max_Vsolver': 1.0474069548268934, 'max_Vdss': 1.0474053257526217, 'max_dQ_over_rating': np.float64(4.994661417794467e-05), 'max_dP_over_rating': np.float64(1.024743509773846e-05), 'P_ratio_med': 0.9999999991378199, 'converged': True}
+{'grid': 'rural1', 'step': 14062, 'alpha': 1.076, 'max_dV': 9.172138164537103e-07, 'max_Vsolver': 1.044963186505713, 'max_Vdss': 1.0449622692918965, 'max_dQ_over_rating': np.float64(2.7660593060339217e-05), 'max_dP_over_rating': np.float64(7.791044266250848e-10), 'P_ratio_med': 0.9999999997071995, 'converged': True}
+{'grid': 'rural1', 'step': 21645, 'alpha': 1.076, 'max_dV': 9.083918142138714e-07, 'max_Vsolver': 1.0444327221409753, 'max_Vdss': 1.044431813749161, 'max_dQ_over_rating': np.float64(2.7567800985581717e-05), 'max_dP_over_rating': np.float64(7.319583677719843e-10), 'P_ratio_med': 0.9999999997042017, 'converged': True}
+{'grid': 'semiurb4', 'step': 14251, 'alpha': 0.912, 'max_dV': 5.932138982256419e-07, 'max_Vsolver': 1.0472490793102787, 'max_Vdss': 1.0472490799552765, 'max_dQ_over_rating': np.float64(4.457557723176037e-05), 'max_dP_over_rating': np.float64(1.9552200200758617e-06), 'P_ratio_med': 1.000000000001879, 'converged': True}
+{'grid': 'semiurb4', 'step': 9453, 'alpha': 0.912, 'max_dV': 6.004231305478669e-07, 'max_Vsolver': 1.04552159473243, 'max_Vdss': 1.0455210092033096, 'max_dQ_over_rating': np.float64(5.630523833424684e-05), 'max_dP_over_rating': np.float64(1.0521496668660529e-09), 'P_ratio_med': 0.9999999996669195, 'converged': True}
+{'grid': 'semiurb4', 'step': 10213, 'alpha': 0.912, 'max_dV': 5.637664488578054e-07, 'max_Vsolver': 1.0428295756954966, 'max_Vdss': 1.04282902662922, 'max_dQ_over_rating': np.float64(2.1110014487264608e-05), 'max_dP_over_rating': np.float64(5.086690183891045e-11), 'P_ratio_med': 1.0000000000053346, 'converged': True}
+done
+    grid  peak  snap95_Vonly  old_table2_snap  snap_peak_Vonly  strict_Vonly_old  snap95_VT  snap_peak_VT  ratio_snap95_to_strict  ratio_snappeak_to_strict
+  rural1 0.603         1.066             1.07            1.688              2.06      1.066         1.688                   0.518                     0.819
+  rural2 0.634         0.738             0.74            1.102              1.17      0.738         1.102                   0.631                     0.942
+  rural3 0.634         0.809             0.81            1.213              1.22      0.809         1.213                   0.663                     0.994
+semiurb4 0.603         0.756             0.76            1.195              1.35      0.756         1.195                   0.560                     0.885
+semiurb5 0.633         0.721             0.72            1.084              1.18      0.721         1.084                   0.611                     0.919
+  urban6 0.633         0.955             0.96            1.441              1.59      0.955         1.441                   0.601                     0.907
+rural1 0
+rural1 1
+rural1 2
+rural2 0
+rural2 1
+rural2 2
+rural3 0
+rural3 1
+rural3 2
+semiurb4 0
+semiurb4 1
+semiurb4 2
+semiurb5 0
+semiurb5 1
+semiurb5 2
+urban6 0
+urban6 1
+urban6 2
+                    hc         vuf_at_hc         above_vuf         above_v         above_th        
+                   min     max       min     max       min     max     min     max      min     max
+grid     vv                                                                                        
+rural1   False  0.6270  0.8262    0.0049  0.0080    0.0050  0.0080  1.0501  1.0503   0.3454  0.4674
+         True   0.8027  1.0664    0.0065  0.0100    0.0065  0.0100  1.0500  1.0501   0.5034  0.6634
+rural2   False  0.5742  0.9727    0.0032  0.0047    0.0032  0.0047  1.0501  1.0502   0.2632  0.5197
+         True   0.7676  1.3184    0.0049  0.0067    0.0049  0.0067  1.0500  1.0501   0.3920  0.7543
+rural3   False  0.6328  0.7734    0.0051  0.0063    0.0052  0.0064  1.0500  1.0501   0.3460  0.4095
+         True   0.9141  1.0957    0.0068  0.0091    0.0068  0.0092  1.0500  1.0501   0.5149  0.6586
+semiurb4 False  0.5918  0.6680    0.0053  0.0074    0.0053  0.0075  1.0501  1.0503   0.3851  0.4507
+         True   0.8145  0.8906    0.0072  0.0113    0.0073  0.0114  1.0501  1.0501   0.5315  0.6010
+semiurb5 False  0.5801  0.9082    0.0034  0.0070    0.0035  0.0071  1.0500  1.0502   0.3468  0.5058
+         True   0.8730  1.2539    0.0054  0.0115    0.0054  0.0116  1.0500  1.0501   0.5824  0.7537
+urban6   False  0.9082  1.2773    0.0039  0.0064    0.0040  0.0064  1.0500  1.0502   0.4814  0.7015
+         True   1.3125  1.7578    0.0067  0.0097    0.0067  0.0098  1.0450  1.0501   0.7310  1.0033

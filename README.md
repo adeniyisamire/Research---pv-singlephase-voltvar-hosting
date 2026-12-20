@@ -36,9 +36,10 @@ Needs a C compiler (gcc). Random draws use fixed seeds (0-9; 0-4 for the zero-se
 alpha = total PV array rating / transformer rating. Hosting capacity = largest alpha with every daylight 15-minute step at or below 1.05 pu and thermal loading at or below 100% ("strict" rule). ILR = array DC rating / inverter AC rating (base case 1.2). Cables: zero-sequence impedance Z0 = 4 Z1 is a derived assumption, not measured data.
 
 ## Verification status (honest summary)
-- Compilation and pandapower validation reproduced from the archived code in a fresh environment (max difference 1.7e-5 pu).
+- On 2026-12-20, in a fresh Python 3.12 virtual environment, I ran `pip install -r requirements.txt`, `bash scripts/smoke_test.sh`, and `bash scripts/run_all.sh 2>&1 | tee rerun_log.txt`. The smoke test ended with `SMOKE TEST PASSED`. The full rerun exited with status 0; the complete output is in `rerun_log.txt`.
+- Compilation and pandapower validation reproduced from the archived code (max difference 1.7e-5 pu).
 - OpenDSS Volt-VAR comparison: voltage differences about 1e-6 pu. A 2% active-power difference in the original check came from the check's expectation ignoring reactive priority; with the corrected expectation (rural1, semiurb4 only) it is below 2e-5 of rating.
-- The full pipeline (`run_all.sh`) has **not** yet been rerun end-to-end from a clean checkout. Update this section after the author's rerun, with the log.
+- Rerun CSV comparison against `results/`: 10 of 13 regenerated files matched exactly: `validation.csv`, `hc_all.csv`, `x1_rating.csv`, `x2_snapshot.csv`, `x6_exact.csv`, `x3b_opendss_rural1_semiurb4.csv`, `diag_vuf.csv`, `s4_real.csv`, `s4_zs.csv`, and `s4_ilr.csv`. The remaining differences are: `fixed.csv` has 24 extra rows and `hc.csv` has 48 extra rows for `semiurb5` and `urban6`, while all rows shared with the archived files match; `x3_opendss_all.csv` has the same 18 rows and values when matched by grid/step/alpha (the archived row order is different), with differences below floating-point tolerance.
 - Zero-sequence data, the Volt-VAR curve (taken from a secondary source, not from the standard's table) and the ILR base case are unverified assumptions. No IEEE 1547-2018 compliance is claimed.
 
 ## AI use and authorship
