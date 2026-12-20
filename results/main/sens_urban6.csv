@@ -1,0 +1,21 @@
+grid,case,control,hc
+urban6,base,none,1.587890625
+urban6,base,vv,1.9453125
+urban6,v0=1.00,none,1.951171875
+urban6,v0=1.00,vv,1.9453125
+urban6,v0=1.035,none,1.0078125
+urban6,v0=1.035,vv,1.927734375
+urban6,Vmax=1.04,none,1.001953125
+urban6,Vmax=1.04,vv,1.669921875
+urban6,Vmax=1.06,none,1.998046875
+urban6,Vmax=1.06,vv,1.9453125
+urban6,Z x0.8,none,1.93359375
+urban6,Z x0.8,vv,1.951171875
+urban6,Z x1.2,none,1.353515625
+urban6,Z x1.2,vv,1.9453125
+urban6,load x0.7,none,1.529296875
+urban6,load x0.7,vv,1.916015625
+urban6,load x1.3,none,1.640625
+urban6,load x1.3,vv,1.98046875
+urban6,steep volt-var,none,1.587890625
+urban6,steep volt-var,vv,1.880859375

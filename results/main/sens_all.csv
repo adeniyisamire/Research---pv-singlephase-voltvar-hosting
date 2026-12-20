@@ -1,0 +1,121 @@
+grid,case,control,hc
+rural1,base,none,2.05078125
+rural1,base,vv,1.98046875
+rural1,v0=1.00,none,2.009765625
+rural1,v0=1.00,vv,2.00390625
+rural1,v0=1.035,none,1.40625
+rural1,v0=1.035,vv,1.9453125
+rural1,Vmax=1.04,none,1.39453125
+rural1,Vmax=1.04,vv,1.9453125
+rural1,Vmax=1.06,none,2.05078125
+rural1,Vmax=1.06,vv,1.98046875
+rural1,Z x0.8,none,2.044921875
+rural1,Z x0.8,vv,1.986328125
+rural1,Z x1.2,none,1.798828125
+rural1,Z x1.2,vv,1.974609375
+rural1,load x0.7,none,1.927734375
+rural1,load x0.7,vv,1.916015625
+rural1,load x1.3,none,2.12109375
+rural1,load x1.3,vv,2.044921875
+rural1,steep volt-var,none,2.05078125
+rural1,steep volt-var,vv,1.875
+rural2,base,none,1.171875
+rural2,base,vv,1.76953125
+rural2,v0=1.00,none,1.93359375
+rural2,v0=1.00,vv,1.927734375
+rural2,v0=1.035,none,0.755859375
+rural2,v0=1.035,vv,1.318359375
+rural2,Vmax=1.04,none,0.75
+rural2,Vmax=1.04,vv,1.0078125
+rural2,Vmax=1.06,none,1.59375
+rural2,Vmax=1.06,vv,1.916015625
+rural2,Z x0.8,none,1.41796875
+rural2,Z x0.8,vv,1.916015625
+rural2,Z x1.2,none,1.001953125
+rural2,Z x1.2,vv,1.517578125
+rural2,load x0.7,none,1.11328125
+rural2,load x0.7,vv,1.6875
+rural2,load x1.3,none,1.21875
+rural2,load x1.3,vv,1.845703125
+rural2,steep volt-var,none,1.171875
+rural2,steep volt-var,vv,1.845703125
+rural3,base,none,1.21875
+rural3,base,vv,1.904296875
+rural3,v0=1.00,none,1.921875
+rural3,v0=1.00,vv,1.916015625
+rural3,v0=1.035,none,0.755859375
+rural3,v0=1.035,vv,1.4765625
+rural3,Vmax=1.04,none,0.75
+rural3,Vmax=1.04,vv,1.072265625
+rural3,Vmax=1.06,none,1.69921875
+rural3,Vmax=1.06,vv,1.904296875
+rural3,Z x0.8,none,1.5
+rural3,Z x0.8,vv,1.904296875
+rural3,Z x1.2,none,1.03125
+rural3,Z x1.2,vv,1.740234375
+rural3,load x0.7,none,1.189453125
+rural3,load x0.7,vv,1.869140625
+rural3,load x1.3,none,1.2421875
+rural3,load x1.3,vv,1.939453125
+rural3,steep volt-var,none,1.21875
+rural3,steep volt-var,vv,1.833984375
+semiurb4,base,none,1.353515625
+semiurb4,base,vv,1.751953125
+semiurb4,v0=1.00,none,1.763671875
+semiurb4,v0=1.00,vv,1.7578125
+semiurb4,v0=1.035,none,0.9140625
+semiurb4,v0=1.035,vv,1.734375
+semiurb4,Vmax=1.04,none,0.908203125
+semiurb4,Vmax=1.04,vv,1.34765625
+semiurb4,Vmax=1.06,none,1.8046875
+semiurb4,Vmax=1.06,vv,1.751953125
+semiurb4,Z x0.8,none,1.6171875
+semiurb4,Z x0.8,vv,1.751953125
+semiurb4,Z x1.2,none,1.177734375
+semiurb4,Z x1.2,vv,1.751953125
+semiurb4,load x0.7,none,1.259765625
+semiurb4,load x0.7,vv,1.740234375
+semiurb4,load x1.3,none,1.44140625
+semiurb4,load x1.3,vv,1.763671875
+semiurb4,steep volt-var,none,1.353515625
+semiurb4,steep volt-var,vv,1.6875
+semiurb5,base,none,1.18359375
+semiurb5,base,vv,1.88671875
+semiurb5,v0=1.00,none,1.91015625
+semiurb5,v0=1.00,vv,1.8984375
+semiurb5,v0=1.035,none,0.779296875
+semiurb5,v0=1.035,vv,1.6171875
+semiurb5,Vmax=1.04,none,0.7734375
+semiurb5,Vmax=1.04,vv,1.13671875
+semiurb5,Vmax=1.06,none,1.611328125
+semiurb5,Vmax=1.06,vv,1.88671875
+semiurb5,Z x0.8,none,1.4296875
+semiurb5,Z x0.8,vv,1.88671875
+semiurb5,Z x1.2,none,1.01953125
+semiurb5,Z x1.2,vv,1.857421875
+semiurb5,load x0.7,none,1.125
+semiurb5,load x0.7,vv,1.845703125
+semiurb5,load x1.3,none,1.2421875
+semiurb5,load x1.3,vv,1.921875
+semiurb5,steep volt-var,none,1.18359375
+semiurb5,steep volt-var,vv,1.81640625
+urban6,base,none,1.587890625
+urban6,base,vv,1.9453125
+urban6,v0=1.00,none,1.951171875
+urban6,v0=1.00,vv,1.9453125
+urban6,v0=1.035,none,1.0078125
+urban6,v0=1.035,vv,1.927734375
+urban6,Vmax=1.04,none,1.001953125
+urban6,Vmax=1.04,vv,1.669921875
+urban6,Vmax=1.06,none,1.998046875
+urban6,Vmax=1.06,vv,1.9453125
+urban6,Z x0.8,none,1.93359375
+urban6,Z x0.8,vv,1.951171875
+urban6,Z x1.2,none,1.353515625
+urban6,Z x1.2,vv,1.9453125
+urban6,load x0.7,none,1.529296875
+urban6,load x0.7,vv,1.916015625
+urban6,load x1.3,none,1.640625
+urban6,load x1.3,vv,1.98046875
+urban6,steep volt-var,none,1.587890625
+urban6,steep volt-var,vv,1.880859375

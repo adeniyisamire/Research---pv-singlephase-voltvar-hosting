@@ -1,0 +1,21 @@
+grid,case,control,hc
+semiurb4,base,none,1.353515625
+semiurb4,base,vv,1.751953125
+semiurb4,v0=1.00,none,1.763671875
+semiurb4,v0=1.00,vv,1.7578125
+semiurb4,v0=1.035,none,0.9140625
+semiurb4,v0=1.035,vv,1.734375
+semiurb4,Vmax=1.04,none,0.908203125
+semiurb4,Vmax=1.04,vv,1.34765625
+semiurb4,Vmax=1.06,none,1.8046875
+semiurb4,Vmax=1.06,vv,1.751953125
+semiurb4,Z x0.8,none,1.6171875
+semiurb4,Z x0.8,vv,1.751953125
+semiurb4,Z x1.2,none,1.177734375
+semiurb4,Z x1.2,vv,1.751953125
+semiurb4,load x0.7,none,1.259765625
+semiurb4,load x0.7,vv,1.740234375
+semiurb4,load x1.3,none,1.44140625
+semiurb4,load x1.3,vv,1.763671875
+semiurb4,steep volt-var,none,1.353515625
+semiurb4,steep volt-var,vv,1.6875

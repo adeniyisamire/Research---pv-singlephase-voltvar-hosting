@@ -1,0 +1,21 @@
+grid,case,control,hc
+rural1,base,none,2.05078125
+rural1,base,vv,1.98046875
+rural1,v0=1.00,none,2.009765625
+rural1,v0=1.00,vv,2.00390625
+rural1,v0=1.035,none,1.40625
+rural1,v0=1.035,vv,1.9453125
+rural1,Vmax=1.04,none,1.39453125
+rural1,Vmax=1.04,vv,1.9453125
+rural1,Vmax=1.06,none,2.05078125
+rural1,Vmax=1.06,vv,1.98046875
+rural1,Z x0.8,none,2.044921875
+rural1,Z x0.8,vv,1.986328125
+rural1,Z x1.2,none,1.798828125
+rural1,Z x1.2,vv,1.974609375
+rural1,load x0.7,none,1.927734375
+rural1,load x0.7,vv,1.916015625
+rural1,load x1.3,none,2.12109375
+rural1,load x1.3,vv,2.044921875
+rural1,steep volt-var,none,2.05078125
+rural1,steep volt-var,vv,1.875

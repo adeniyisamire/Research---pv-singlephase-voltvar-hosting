@@ -1,0 +1,17 @@
+grid,seed,rule,vv,screened,full_year
+rural1,0,random,False,0.4277,0.4277
+rural1,0,random,True,0.6211,0.6211
+rural1,0,volt1,False,0.8145,0.8145
+rural1,0,volt1,True,1.1074,1.1074
+rural1,1,random,False,0.9316,0.9316
+rural1,1,random,True,1.3242,1.3242
+rural1,1,volt1,False,0.9375,0.9375
+rural1,1,volt1,True,1.3066,1.3066
+semiurb4,0,random,False,0.4863,0.4512
+semiurb4,0,random,True,0.6445,0.6035
+semiurb4,0,volt1,False,0.4688,0.4688
+semiurb4,0,volt1,True,0.6621,0.6621
+semiurb4,1,random,False,0.4805,0.4805
+semiurb4,1,random,True,0.7266,0.7266
+semiurb4,1,volt1,False,0.5859,0.5859
+semiurb4,1,volt1,True,0.8906,0.8906
